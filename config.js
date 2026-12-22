@@ -2,11 +2,11 @@
 // While these are empty, the site runs as a demo.
 window.SITE = {
   firebase: {
-    apiKey: "",
-    authDomain: "",
-    databaseURL: "",
-    projectId: "",
-    appId: ""
+    apiKey: "AIzaSyC10n3PvR9_1vXe9SmGi7Xs0bVxJPCnR14",
+    authDomain: "prachi-kashish.firebaseapp.com",
+    databaseURL: "https://prachi-kashish-default-rtdb.firebaseio.com",
+    projectId: "prachi-kashish",
+    appId: "1:994577681779:web:c58d3281fe76d266dfc906"
   },
 
   // Optional. Only needed if calls won't connect on some networks (see SETUP.md).
